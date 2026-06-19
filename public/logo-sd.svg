@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
+  <!-- Cap Top (Blue) -->
+  <polygon points="12,2 22,7 12,12 2,7" fill="#0284c7" />
+  <!-- Cap Border/Under -->
+  <polygon points="12,2.5 21,7 12,11.5 3,7" fill="#0ea5e9" opacity="0.8" />
+  <!-- Tassel (Yellow Accent) -->
+  <path d="M22 7v7c0 0.8-0.5 1.5-1 1.5s-1-0.7-1-1.5V7" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+  <!-- Shield/Bottom lines (Warmth/Stabilitas) -->
+  <path d="M6 10.5V16c0 3.3 2.7 6 6 6s6-2.7 6-6v-5.5" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8 12v3.5c0 2.2 1.8 4 4 4s4-1.8 4-4V12" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

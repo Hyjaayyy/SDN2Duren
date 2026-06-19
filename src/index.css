@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f0f9ff;
+  --color-primary-100: #e0f2fe;
+  --color-primary-200: #bae6fd;
+  --color-primary-300: #7dd3fc;
+  --color-primary-400: #38bdf8;
+  --color-primary-500: #0ea5e9;
+  --color-primary-600: #0284c7;
+  --color-primary-700: #0369a1;
+  --color-primary-800: #075985;
+  --color-primary-900: #0c4a6e;
+  --color-primary-950: #082f49;
+
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fef3c7;
+  --color-accent-200: #fde68a;
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+  --color-accent-700: #b45309;
+  --color-accent-800: #92400e;
+  --color-accent-900: #78350f;
+  --color-accent-950: #451a03;
+
+  --font-sans: "Outfit", "Inter", sans-serif;
+
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-fade-in-up: fadeInUp 0.6s ease-out forwards;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Custom Base Layer styles */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased selection:bg-primary-200 selection:text-primary-900;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply tracking-tight font-sans text-slate-900;
+}
+
+/* Custom Component classes */
+.dots-pattern {
+  background-image: radial-gradient(#bae6fd 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.dots-pattern-accent {
+  background-image: radial-gradient(#fde68a 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-lg border-b border-slate-200/50 shadow-sm transition-all duration-300;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-full font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-primary-600/30 transform hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+}
+
+.btn-accent {
+  @apply px-6 py-3 bg-accent-500 hover:bg-accent-600 text-slate-900 hover:text-black rounded-full font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-accent-500/30 transform hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-accent-400 focus:ring-offset-2;
+}
+
+.btn-outline {
+  @apply px-6 py-3 border-2 border-primary-600 text-primary-600 hover:bg-primary-50 rounded-full font-semibold transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.blob-shape {
+  border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+}
